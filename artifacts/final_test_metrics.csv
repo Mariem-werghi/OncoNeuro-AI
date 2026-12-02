@@ -1,0 +1,9 @@
+Metric,Score
+Accuracy,0.9883720930232558
+Precision,1.0
+Recall,0.96875
+F1,0.9841269841269841
+Specificity,1.0
+AUC,1.0
+False_Negatives,1.0
+False_Positives,0.0

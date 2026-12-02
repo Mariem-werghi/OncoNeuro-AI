@@ -1,0 +1,6 @@
+{
+    "Neurons": 8.0,
+    "Learning_Rate": 0.001,
+    "Batch_Size": 16.0,
+    "Epochs": 50.0
+}
